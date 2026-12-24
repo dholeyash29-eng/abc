@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<robot name="4wheeled_diff_drive_robot" xmlns:xacro="http://www.ros.org/wiki/xacro">
+
+<xacro:include filename="$(find robot_description)/urdf/inertial_macros.xacro" />
+<xacro:include filename="$(find robot_description)/urdf/4wheeled_gazebo_control.xacro" />
+<xacro:include filename="$(find robot_description)/urdf/4wheeled_ros2_control.xacro" />
+<xacro:include filename="$(find robot_description)/urdf/4wheeled_robot_body.xacro" />
+
+</robot>
